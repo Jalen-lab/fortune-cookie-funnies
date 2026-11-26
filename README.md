@@ -26,7 +26,7 @@ python3 main.py
 
 The program writes exactly the line above, and nothing else, to
 `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (or `/output` when that is
-unset). The line is 71 characters, inside the 1–120 character gate,
+unset). The line is 68 characters, inside the 1–120 character gate,
 a single line of UTF-8 text. It writes the same line on every run,
 and leaves the output readable (mode 0644).
 
